@@ -13,14 +13,14 @@ namespace _6Lab
             while (true)
             {
                 Console.Clear();
-                Console.WriteLine("=== СИСТЕМА СОТРУДНИКОВ ===");
+                Console.WriteLine("\n=== СИСТЕМА СОТРУДНИКОВ ===");
 
                 if (employees.Count > 0)
                 {
                     Console.WriteLine("\nСписок сотрудников:");
                     foreach (var e in employees)
                     {
-                        Console.WriteLine($"ID: {e.Id} | {e.GetInfo()} | ЗП: {e.CalculateSalary():F2} руб.");
+                        Console.WriteLine($"\nID: {e.Id} | {e.GetInfo()} | ЗП: {e.CalculateSalary():F2} руб.");
                     }
                 }
                 else
